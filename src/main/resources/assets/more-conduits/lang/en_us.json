@@ -1,0 +1,13 @@
+{
+  "itemgroup.more-conduits" : "More Conduits !",
+
+  "item.more-conduits.shulker_accumulator" : "Shulker accumulator",
+  "item.more-conduits.heart_of_the_end" : "Heart of the End",
+  "item.more-conduits.glowing_nautilus_shell" : "Glowing Nautilus Shell",
+
+  "block.more-conduits.shulker_conduit" : "§dShulker Conduit",
+  "tooltip.more-conduits.accumulator_power" : "Power: %s/%s",
+  "effect.more-conduits.conduit_flight" : "Conduit Flight",
+
+  "block.more-conduits.light_conduit" : "§eLight Conduit"
+}

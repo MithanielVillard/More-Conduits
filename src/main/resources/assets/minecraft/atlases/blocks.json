@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "entity/shulker_conduit",
+      "prefix": "entity/shulker_conduit/"
+    },
+    {
+      "type": "directory",
+      "source": "entity/light_conduit",
+      "prefix": "entity/light_conduit/"
+    }
+  ]
+}

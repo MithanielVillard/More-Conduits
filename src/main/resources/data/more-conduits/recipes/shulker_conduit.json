@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:shulker_shell"
+    },
+    "X": {
+      "item": "more-conduits:heart_of_the_end"
+    }
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "item": "more-conduits:shulker_conduit"
+  },
+  "show_notification": true
+}

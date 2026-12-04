@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "more-conduits",
+	"version": "${version}",
+	"name": "More Conduits !",
+	"description": "More Conduits ! adds new vanilla styled conduit with unique combination of effects",
+	"authors": [
+		"Mird"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/MithanielVillard/MoreConduit"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/more-conduits/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fr.mvh.MoreConduits"
+		],
+		"client" : [
+			{
+				"value": "fr.mvh.MoreConduitsClient"
+			}
+		]
+	},
+	"mixins": [
+		"more-conduits.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
